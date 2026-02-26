@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: tortoise
+      POSTGRES_USER: tortoise
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "5432:5432"

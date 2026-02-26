@@ -1,0 +1,16 @@
+[project]
+name = "tortoise-play"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "tortoise-orm==0.22.1",
+    "aerich==0.7.2",
+    "fastapi==0.115.0",
+    "uvicorn[standard]==0.32.0",
+    "asyncpg==0.30.0",
+]
+
+[tool.aerich]
+tortoise_orm = "app.config.TORTOISE_ORM"
+location = "./migrations"
+src_folder = "./."
